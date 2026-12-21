@@ -1,6 +1,3 @@
--- [OBFUSCATED] CarCustomizer / Script Protegido
--- Gerado automaticamente | XOR + Base64 + HEX + Dead Code
-
 local _0x143D = 289 % 886; local _0x22F9 = _0x143D; local _0x02AE = type(_0x22F9) == 'number' and _0x22F9 or 0
 local _0x13C4 = 450 % 520; local _0x1D30 = _0x13C4; local _0x1044 = type(_0x1D30) == 'number' and _0x1D30 or 0
 local _0x0A48 = 495 * 66; local _0x1CDE = _0x0A48; local _0x068E = type(_0x1CDE) == 'number' and _0x1CDE or 0
